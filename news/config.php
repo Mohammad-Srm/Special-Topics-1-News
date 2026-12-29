@@ -1,0 +1,10 @@
+<?php
+
+$conn=mysqli_connect("localhost","root","","news");
+
+if(!$conn)
+{
+    die("Connection failed");
+}
+
+?>
